@@ -190,6 +190,7 @@ export class LGVoice extends HTMLElement {
       </style>
 
       <div class="wrapper">
+        <slot name="voice"></slot>
         <md-icon-button id="micButton" aria-label="Microphone">
             <svg class="mic" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                   <path fill="var(--md-sys-color-primary)"
@@ -422,7 +423,7 @@ export class LGVoice extends HTMLElement {
     let imageUrl = ""; //for dynamically changing image on the balloon
     let imageUrl1 = ""; //for direct location queries
   
-    const showOnlyPattern = /^take me to\s+|^show me\s+|^send me to+|^fly to/i;
+    const showOnlyPattern = /^take me to\s+|^show me\s+|^send me to\s+|^fly to\s+/i;
     let geminiTextResponse = ""; //for gemini response
     let geminiResponse = ""; //for direct location queries
     let identifiedLocation = "";
