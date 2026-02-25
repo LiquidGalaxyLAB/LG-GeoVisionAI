@@ -190,6 +190,7 @@ export class LGVoice extends HTMLElement {
       </style>
 
       <div class="wrapper">
+        <slot name="voice"></slot>
         <md-icon-button id="micButton" aria-label="Microphone">
             <svg class="mic" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                   <path fill="var(--md-sys-color-primary)"
