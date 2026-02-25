@@ -422,7 +422,7 @@ export class LGVoice extends HTMLElement {
     let imageUrl = ""; //for dynamically changing image on the balloon
     let imageUrl1 = ""; //for direct location queries
   
-    const showOnlyPattern = /^take me to\s+|^show me\s+|^send me to+|^fly to/i;
+    const showOnlyPattern = /^take me to\s+|^show me\s+|^send me to\s+|^fly to\s+/i;
     let geminiTextResponse = ""; //for gemini response
     let geminiResponse = ""; //for direct location queries
     let identifiedLocation = "";
