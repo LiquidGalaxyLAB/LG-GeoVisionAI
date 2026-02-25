@@ -2,6 +2,7 @@ import { checkConnection } from "../api/checkconnection.mjs";
 import { sendkml } from "../api/sendkml.mjs";
 import { showballoon } from "../api/balloon.mjs";
 import { flytoview } from "../api/flytoview.mjs";
+import { stopAllSounds } from "../utils/audio.mjs";
 import "./voice.mjs";
 import {exportprocessQueryExternally} from "./voice.mjs"
 import "./sample-queries-tab.mjs";
@@ -222,19 +223,4 @@ export class Home extends HTMLElement {
       icon.textContent = "close";
     }
   }
-}
-
-const oceanSound = new Audio('./assets/ocean.mp3');
-const fireSound = new Audio('./assets/fire.mp3');
-
-oceanSound.loop = true;
-fireSound.loop = true;
-fireSound.volume = 0.25;
-oceanSound.volume = 0.25;
-
-function stopAllSounds() {
-  oceanSound.pause();
-  fireSound.pause();
-  oceanSound.currentTime = 0;
-  fireSound.currentTime = 0;
 }
