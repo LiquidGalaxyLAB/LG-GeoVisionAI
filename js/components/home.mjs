@@ -129,7 +129,7 @@ export class Home extends HTMLElement {
     const animateAttribute = this.getAttribute("animate");
 
     if (animateAttribute === "true") {
-      this.shadowRoot.querySelector("svg").classList.add("animate");
+      this.shadowRoot.querySelector("img")?.classList.add("animate");
     }
     this.checkConnectionStatus();
   }
